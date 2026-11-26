@@ -82,32 +82,50 @@ the sum.
 
 ## Status of novelty
 
-Literature check by a research agent (web search, same day); I did not open the papers myself.
+Literature check, 2026-11-25 by web search and re-done 2026-11-26 against the sources.
+Read in full: Volk's paper. Read as abstracts only: the ECCC reports. Not opened: Jukna's
+book, Brosenne–Homeister–Waack. Nothing after July 2026 was searched for.
 
-- Superpolynomial lower bounds for general ⊕BP1 are open in the published literature.
-  The best is Ω(n²/log² n): Ben Lee Volk, "A Lower Bound for Read-Once Parity Branching
-  Programs", arXiv:2607.05944 (July 2026), which states the superpolynomial question as
-  open and cites Jukna's book, Research Problem 16.14. Before that, n^{3/2}/log n.
-  My recollection "no bound known" was too strong; "nothing superpolynomial" is right.
-- Volk's paper already has the translation used above (his Claim 2.6: ⊕BP1 size is at
-  least the syntactically multilinear ABP size over F_2 of the multilinear polynomial).
-  So the reduction is not new. The best syntactically multilinear ABP bound was also
-  quadratic (Alon–Kumar–Volk).
-- Restricted models have exponential bounds: oblivious (Jukna), graph-driven variants
-  (Bollig–Waack–Woelfel; Brosenne–Homeister–Waack), and the nondeterministic (OR) case
-  via multi-partition communication (Ďuriš–Hromkovič–Jukna–Sauerhoff–Schnitger).
+- Superpolynomial lower bounds for general ⊕BP1 are open in the published literature, as
+  of Ben Lee Volk, "A Lower Bound for Read-Once Parity Branching Programs",
+  arXiv:2607.05944 (7 July 2026). His Theorem 1.2 is the best bound, Ω(n²/log² n). Before
+  it, Ω(n^{3/2}/log n) by Nečiporuk's method (attributed to Pudlák, written up in
+  Karchmer–Wigderson 1993). My recollection "no bound known" was too strong; "nothing
+  superpolynomial" is right.
+- The open problem is Jukna's book, Research Problem 16.14. Volk describes it once as
+  asking for *exponential* bounds and once as super-polynomial; I have not read Jukna's
+  wording. Our bounds are superpolynomial and at best quasipolynomial, so they would not
+  meet an "exponential" reading.
+- The translation used above is Volk's Claim 2.6: "If f requires syntactically multilinear
+  ABPs of size S, then f_bool requires read-once ⊕-BPs of size S" (he also notes the
+  converse, so the two sizes agree in his model). His size counts edges, his programs are
+  edge-labelled, and his ABP edges carry a constant or a function of one variable. The
+  inequality displayed above, with general ABPs, is weaker and follows from his. The
+  hierarchy paper's lemma counts vertices; that does not matter for superpolynomial bounds.
+- Volk also states the route: superpolynomial ⊕BP1 bounds "would follow from
+  super-polynomial lower bounds for syntactically multilinear algebraic branching
+  programs" (his Section 5). So Corollary 1 is the implication he names, applied to a new
+  claimed input.
+- The best lower bound for syntactically multilinear ABPs was almost quadratic,
+  Ω(n²/log² n): Alon–Kumar–Volk (proved for circuits, building on Raz–Shpilka–Yehudayoff),
+  and still the best according to Fabris–Limaye–Srinivasan–Yehudayoff (ECCC TR26-001).
+- Restricted models with exponential bounds: oblivious (Jukna, per Volk); well-structured
+  graph-driven ⊕BP1 (Bollig–Waack–Woelfel, ECCC TR01-073); and nondeterministic (OR)
+  read-once programs via multipartition communication (Ďuriš–Hromkovič–Jukna–Sauerhoff–
+  Schnitger, ECCC TR01-066). Brosenne–Homeister–Waack studied general graph-driven ⊕BP1
+  and proved lower bounds in restricted settings; I could not confirm how strong.
 - Neither the OpenAI paper nor the Anthropic repository mentions read-once or Boolean
-  branching programs (checked by grep and by the agent). The agent, asked only for the
-  literature, drew the same inference independently.
+  branching programs (checked by grep).
 
-So: the reduction is known, the algebraic theorem is OpenAI's claim, and what is ours is
-putting them together (Corollary 1) and the expander calculation (Corollary 2). If the
-hierarchy paper holds, Corollary 1 answers a textbook open problem and Corollary 2 gives
-the quantitatively strongest bound I know how to get from its lemmas. Both are small steps.
+So: the reduction is Volk's, the route is the one he points to, and the algebraic theorem
+is OpenAI's unverified claim. What is ours is noticing that the claim supplies the missing
+input (Corollary 1) and the expander calculation (Corollary 2). If the hierarchy paper
+holds, Corollary 1 gives the first superpolynomial ⊕BP1 lower bound, and Corollary 2 is the
+quantitatively strongest bound I know how to get from its lemmas. Both are small steps.
 
 Also returned, for yesterday's question: no standard notion of "cylinder-intersection
 rank over a field" for number-on-forehead protocols turned up, and nothing linking it to
 the no-three-way-interaction models of algebraic statistics. Unconfirmed either way.
 
 Links: https://arxiv.org/abs/2607.05944 · https://eccc.weizmann.ac.il/report/2026/001/ ·
-https://eccc.weizmann.ac.il/report/2001/066/ · https://eccc.weizmann.ac.il/report/2023/212
+https://eccc.weizmann.ac.il/report/2001/066/ · https://eccc.weizmann.ac.il/report/2001/073/

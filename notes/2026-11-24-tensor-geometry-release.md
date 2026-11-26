@@ -1,6 +1,6 @@
 # Session notes, 2026-11-24: the "tensor geometry" release (ω = 9/4 and friends)
 
-**Read the two correction sections near the end first.** Earlier sections are left as written during the session and contain statements later found wrong (the release was nine manuscripts, not seven; the two labs' VP ≠ VNP papers were hours apart; RH does have an AI-written guide).
+**Read the three correction sections first** ("Corrections to the above", "RH correction" and "Navier–Stokes correction", all near the end). Earlier sections are left as written during the session and contain statements later found wrong (the release was nine manuscripts, not seven; the two labs' VP ≠ VNP papers were hours apart; RH does have an AI-written guide).
 
 Informal notes from a conversation with Evan. Reactions and context, not audits.
 Nothing here is verified: I read LaTeX sources (intros, key sections, READMEs, the
@@ -32,7 +32,7 @@ on 2); "shock" was the correct word for what was sitting behind the last line.
 | The matrix multiplication exponent is nine fourths | ω_F = 9/4 over every field; ⌈n^{9/4}/2⌉ nonscalar gates at every n ≥ 2; rectangular formula; α = 1/2 (paper text says 1/2 ≤ α ≤ 2/3, scope doc says = 1/2); refutes Strassen's tight-tensor conjecture | exponent yes; per-n gate bound no |
 | Logarithmic exponent of finite Fourier transforms | DFT / Walsh–Hadamard cost N(log N)^{1/2+o(1)} linear gates, both directions | both bounds yes; polynomial-multiplication lower bound no |
 | Logarithmic exponent of integer multiplication on tapes | multitape TM in n(log n)^{1/2+o(1)}; Ω(n√log n) under "Weak ETH" (no 2^{O(v^{1-η})} 3-SAT) | yes; division and square root no |
-| An exponential bound for sunflowers | C_r^k | existence of C_r yes; explicit constant no |
+| An exponential bound for sunflowers | more than B_r^k sets of size ≤ k contain an r-sunflower | existence of some base C_r yes; the explicit B_r no |
 
 Upstream of these: Oct 2 "ω ≤ 9/4" (so "the upper bound was known" = known for seven
 weeks; extended to all fields by Amanov–van den Berg–Zuiddam, arXiv 2610.30054) and
@@ -173,14 +173,14 @@ the event if it is right.
 
 ## Earlier sessions (recovered from chat logs; no notes were written at the time)
 
-- **Oct 27, ETH** (`~/math` session a11c07c8). Read the OpenAI paper's overview. Verdicts
+- **Oct 27, ETH.** Read the OpenAI paper's overview. Verdicts
   then: ETH should have been on the list at B tier next to Unique Games (a coverage
   miss, not to be added retroactively); the algorithm is galactic (beats PPSZ around
   n ≈ e^(2,000,000) by rough arithmetic); Impagliazzo's five worlds unaffected, the
   milestone that would matter is 2^{n^{o(1)}}. Context recorded: a working group led by
   Impagliazzo, Paturi and Ryan Williams was to examine it; Manifold ETH went 82% → 2%.
   Offered README annotations were never written.
-- **Nov 24 early morning, VP ≠ VNP** (this repo, session a29fe0c7). Read
+- **Nov 24 early morning, VP ≠ VNP.** Read
   anthropics/formal-math `vp-vnp/`: "VP ≠ VNP over every field" by "Claude (Anthropic)",
   merged Nov 23, 2^{Ω((log m)^{4/3})} for Hamiltonian cycle and the permanent, border
   version included, Lean statement file, no human check. Proof shape noted then: prices
@@ -189,7 +189,7 @@ the event if it is right.
   diagonalization V = 1 + V in the contracting case. Verdict then: biggest lower bound
   complexity theory has had; still B tier on the "what a solution buys" axis; ETH
   ranked above it. The sibling `eth/` folder (Claude's 3-SAT paper, Oct 27) was not read.
-- **Nov 21** (session ff3f546d): timeline context (July Jacobian counterexample, August
+- **Nov 21:** timeline context (July Jacobian counterexample, August
   Astra batch, Oct 6 openai/math release of 722 manuscripts, Nov 20 Lean-only RH).
 
 ## Putting the two labs side by side (the part I had not connected before today)
@@ -225,7 +225,7 @@ the event if it is right.
 
 ## Exploration: can prices give number-on-forehead (NOF) lower bounds?
 
-Evan: "this one can be yours... let's go exploring." Pre-stated guess before starting
+Evan suggested exploring this as an open-ended question. Pre-stated guess before starting
 (said in chat, not written down first, so discount it): most likely outcome is a quick
 obstruction. That is what happened, and the obstruction is informative.
 
@@ -272,7 +272,7 @@ obstruction. That is what happened, and the obstruction is informative.
 - Hence at centered unit placements cylinder products (indeed pairwise-interaction
   tensors) come within o(δ·n) of the maximum price of any tensor of that format, so
   H(T_f) − sup_C H(C) = o(δ n) and the method gives nothing.
-- Numerical sanity check (scratch script check_minors.py, exact arithmetic, small cases
+- Numerical sanity check (`scratch/check_minors.py`, exact arithmetic, small cases
   up to 3 sites × 3 columns and 2 copies): zero violations of the no-three-way-interaction
   "cube ratio" identity among 372 testable cubes. This checks my algebra, not their theorem.
 
@@ -320,6 +320,11 @@ forced. We had not: the list's October note at #7 said "no regularity and no blo
 the Millennium problem is untouched", which was wrong when written.
 - Forced: OpenAI, Sept 8, blowup with smooth forcing (Clay alternatives C and D), Lean.
   Read only via an NYU Shanghai write-up, not the primary announcement.
+  (Nov 26: primary sources read. OpenAI's post, the paper's Theorem 1.1 and the Lean
+  repository openai/NavierStokesAndEuler support the README's description; the Lean hedge
+  was dropped. arXiv 2610.08144 finds places where the Lean proves weaker intermediate
+  estimates than the paper states, and claims no error in the theorem. The "porous-medium"
+  item came only from the write-up and was removed.)
 - Unforced: Alpöge–Buckmaster, Nov 20, tristanbuckmaster/navier-stokes. Primary README read.
   Lean is conditional: profile ⇒ breakdown, certificate ⇒ profile; the certificate and the
   interval-arithmetic check are not released; package patched on release day, not rebuilt.

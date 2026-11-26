@@ -2,17 +2,17 @@
 <rect width="1280" height="734" fill="#131316"/>
 <text x="12" y="30" fill="#f4f4f5" font-size="22" font-weight="bold">Open Problems in Mathematics — a tier list</text>
 <text x="12" y="54" fill="#a1a1aa" font-size="14">ranked by structural centrality &#215; how much a proof would transform mathematics &#8212; not fame, not difficulty &#183; July 2026 &#183; full annotated list below</text>
-<text x="1268" y="30" fill="#f59e0b" font-size="13" text-anchor="end">&#10033; = claimed settled by openai/math, Oct 2026 &#8212; unverified</text>
+<text x="1268" y="30" fill="#f59e0b" font-size="13" text-anchor="end">&#10033; = claimed settled, Oct&#8211;Nov 2026 (see notes below) &#8212; unverified</text>
 <rect x="0" y="74" width="150" height="64" fill="#ff7f7e"/>
 <rect x="152" y="74" width="1128" height="64" fill="#1e1e22"/>
 <text x="75.0" y="104.0" fill="#18181b" font-size="30" font-weight="bold" text-anchor="middle" dominant-baseline="middle">S</text>
 <text x="75.0" y="126.0" fill="#18181b" font-size="10.5" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Load-bearing pillars</text>
-<rect x="162" y="84" width="147" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="235.5" y="100.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Riemann Hypothesis</text>
-<rect x="317" y="84" width="68" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="351.0" y="100.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">P vs NP</text>
-<rect x="393" y="84" width="140" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="463.0" y="100.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Langlands program</text>
+<rect x="162" y="84" width="164" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
+<text x="244.0" y="100.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Riemann Hypothesis</text>
+<rect x="334" y="84" width="68" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="368.0" y="100.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">P vs NP</text>
+<rect x="410" y="84" width="140" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="480.0" y="100.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Langlands program</text>
 <rect x="0" y="142" width="150" height="128" fill="#ffbf7f"/>
 <rect x="152" y="142" width="1128" height="128" fill="#1e1e22"/>
 <text x="75.0" y="204.0" fill="#18181b" font-size="30" font-weight="bold" text-anchor="middle" dominant-baseline="middle">A</text>
@@ -23,14 +23,14 @@
 <text x="364.0" y="168.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Hodge</text>
 <rect x="399" y="152" width="206" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
 <text x="502.0" y="168.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Tate + Standard Conjectures</text>
-<rect x="613" y="152" width="185" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="705.5" y="168.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Navier–Stokes regularity</text>
-<rect x="806" y="152" width="157" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="884.5" y="168.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Yang–Mills mass gap</text>
-<rect x="971" y="152" width="40" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="991.0" y="168.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">abc</text>
-<rect x="1019" y="152" width="222" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="1130.0" y="168.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Prime k-tuples (twin primes)</text>
+<rect x="613" y="152" width="202" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
+<text x="714.0" y="168.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Navier–Stokes regularity</text>
+<rect x="823" y="152" width="157" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="901.5" y="168.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Yang–Mills mass gap</text>
+<rect x="988" y="152" width="40" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="1008.0" y="168.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">abc</text>
+<rect x="1036" y="152" width="222" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="1147.0" y="168.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Prime k-tuples (twin primes)</text>
 <rect x="162" y="190" width="147" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
 <text x="235.5" y="206.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Smooth 4D Poincaré</text>
 <rect x="317" y="190" width="75" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
@@ -53,20 +53,20 @@
 <text x="75.0" y="377.0" fill="#18181b" font-size="10.5" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Major within their fields</text>
 <rect x="162" y="284" width="75" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
 <text x="199.5" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Goldbach</text>
-<rect x="245" y="284" width="75" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="282.5" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Lindelöf</text>
-<rect x="328" y="284" width="95" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="375.5" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Zilber–Pink</text>
-<rect x="431" y="284" width="116" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="489.0" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Inverse Galois</text>
-<rect x="555" y="284" width="144" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="627.0" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Section conjecture</text>
-<rect x="707" y="284" width="102" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="758.0" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Slice-ribbon</text>
-<rect x="817" y="284" width="144" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="889.0" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">L-space conjecture</text>
-<rect x="969" y="284" width="116" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="1027.0" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">4D Schoenflies</text>
+<rect x="245" y="284" width="92" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
+<text x="291.0" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Lindelöf</text>
+<rect x="345" y="284" width="95" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="392.5" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Zilber–Pink</text>
+<rect x="448" y="284" width="116" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="506.0" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Inverse Galois</text>
+<rect x="572" y="284" width="144" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="644.0" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Section conjecture</text>
+<rect x="724" y="284" width="102" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="775.0" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Slice-ribbon</text>
+<rect x="834" y="284" width="144" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="906.0" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">L-space conjecture</text>
+<rect x="986" y="284" width="116" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="1044.0" y="300.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">4D Schoenflies</text>
 <rect x="162" y="322" width="204" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
 <text x="264.0" y="338.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Mirror symmetry (SYZ/HMS)</text>
 <rect x="374" y="322" width="95" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
@@ -83,38 +83,38 @@
 <text x="1136.5" y="338.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Hadwiger</text>
 <rect x="162" y="360" width="98" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
 <text x="211.0" y="376.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Erdős APs</text>
-<rect x="268" y="360" width="85" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="310.5" y="376.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Sunflower</text>
-<rect x="361" y="360" width="126" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="424.0" y="376.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Hadwiger–Nelson</text>
-<rect x="495" y="360" width="130" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="560.0" y="376.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Inscribed square</text>
-<rect x="633" y="360" width="199" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="732.5" y="376.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Sphere packing (general d)</text>
-<rect x="840" y="360" width="102" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="891.0" y="376.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Erdős–Hajnal</text>
-<rect x="950" y="360" width="143" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="1021.5" y="376.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Continuum problem</text>
-<rect x="1101" y="360" width="122" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
-<text x="1162.0" y="376.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Unique Games</text>
-<rect x="162" y="398" width="61" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="192.5" y="414.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">ω = 2?</text>
-<rect x="231" y="398" width="82" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="272.0" y="414.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">VP vs VNP</text>
-<rect x="321" y="398" width="68" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="355.0" y="414.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">P = BPP</text>
-<rect x="397" y="398" width="40" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="417.0" y="414.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">KLS</text>
-<rect x="445" y="398" width="75" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="482.5" y="414.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">3D Ising</text>
-<rect x="528" y="398" width="40" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="548.0" y="414.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">KPZ</text>
-<rect x="576" y="398" width="216" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
-<text x="684.0" y="414.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Free group factors ('26 +)</text>
-<rect x="800" y="398" width="98" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="849.0" y="414.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">MLC ('26 +)</text>
-<rect x="906" y="398" width="92" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="952.0" y="414.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">+44 more ↓</text>
+<rect x="268" y="360" width="101" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
+<text x="318.5" y="376.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Sunflower</text>
+<rect x="377" y="360" width="126" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="440.0" y="376.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Hadwiger–Nelson</text>
+<rect x="511" y="360" width="130" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="576.0" y="376.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Inscribed square</text>
+<rect x="649" y="360" width="199" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="748.5" y="376.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Sphere packing (general d)</text>
+<rect x="856" y="360" width="102" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="907.0" y="376.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Erdős–Hajnal</text>
+<rect x="966" y="360" width="143" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="1037.5" y="376.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Continuum problem</text>
+<rect x="1117" y="360" width="122" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
+<text x="1178.0" y="376.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Unique Games</text>
+<rect x="162" y="398" width="78" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
+<text x="201.0" y="414.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ ω = 2?</text>
+<rect x="248" y="398" width="98" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
+<text x="297.0" y="414.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ VP vs VNP</text>
+<rect x="354" y="398" width="68" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="388.0" y="414.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">P = BPP</text>
+<rect x="430" y="398" width="40" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="450.0" y="414.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">KLS</text>
+<rect x="478" y="398" width="75" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="515.5" y="414.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">3D Ising</text>
+<rect x="561" y="398" width="40" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="581.0" y="414.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">KPZ</text>
+<rect x="609" y="398" width="216" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
+<text x="717.0" y="414.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Free group factors ('26 +)</text>
+<rect x="833" y="398" width="98" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="882.0" y="414.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">MLC ('26 +)</text>
+<rect x="939" y="398" width="92" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="985.0" y="414.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">+44 more ↓</text>
 <rect x="0" y="444" width="150" height="90" fill="#7fff7f"/>
 <rect x="152" y="444" width="1128" height="90" fill="#1e1e22"/>
 <text x="75.0" y="487.0" fill="#18181b" font-size="30" font-weight="bold" text-anchor="middle" dominant-baseline="middle">C</text>

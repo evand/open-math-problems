@@ -3,19 +3,19 @@
 
 TIERS = [
     ("S", "#ff7f7e", "Load-bearing pillars",
-     ["Riemann Hypothesis", "P vs NP", "Langlands program"]),
+     ["✱ Riemann Hypothesis", "P vs NP", "Langlands program"]),
     ("A", "#ffbf7f", "Field-defining",
-     ["Birch–Swinnerton-Dyer", "Hodge", "Tate + Standard Conjectures", "Navier–Stokes regularity",
+     ["Birch–Swinnerton-Dyer", "Hodge", "Tate + Standard Conjectures", "✱ Navier–Stokes regularity",
       "Yang–Mills mass gap", "abc", "Prime k-tuples (twin primes)", "Smooth 4D Poincaré",
       "Schanuel", "Bombieri–Lang", "One-way functions", "Fontaine–Mazur + Bloch–Kato",
       "Borel & Novikov", "✱ Hilbert's 16th", "Cosmic censorship"]),
     ("B", "#ffdf80", "Major within their fields",
-     ["Goldbach", "Lindelöf", "Zilber–Pink", "Inverse Galois", "Section conjecture",
+     ["Goldbach", "✱ Lindelöf", "Zilber–Pink", "Inverse Galois", "Section conjecture",
       "Slice-ribbon", "L-space conjecture", "4D Schoenflies", "Mirror symmetry (SYZ/HMS)",
       "Restriction", "Invariant subspace", "Soliton resolution", "✱ Kaplansky", "✱ Thompson's F amenable?",
-      "✱ Hadwiger", "✱ Erdős APs", "Sunflower", "Hadwiger–Nelson", "Inscribed square",
+      "✱ Hadwiger", "✱ Erdős APs", "✱ Sunflower", "Hadwiger–Nelson", "Inscribed square",
       "Sphere packing (general d)", "Erdős–Hajnal", "Continuum problem", "✱ Unique Games",
-      "ω = 2?", "VP vs VNP", "P = BPP", "KLS", "3D Ising", "KPZ",
+      "✱ ω = 2?", "✱ VP vs VNP", "P = BPP", "KLS", "3D Ising", "KPZ",
       "✱ Free group factors ('26 +)", "MLC ('26 +)", "+44 more ↓"]),
     ("C", "#7fff7f", "Famous but narrow",
      ["Odd perfect numbers", "∞ Mersenne primes", "Normality of π", "γ irrational?",
@@ -71,7 +71,7 @@ svg.append(f'<text x="{PAD+2}" y="54" fill="#a1a1aa" font-size="14">ranked by st
            '&#215; how much a proof would transform mathematics &#8212; not fame, not difficulty &#183; '
            'July 2026 &#183; full annotated list below</text>')
 svg.append(f'<text x="{W-PAD-2}" y="30" fill="#f59e0b" font-size="13" text-anchor="end">'
-           '&#10033; = claimed settled by openai/math, Oct 2026 &#8212; unverified</text>')
+           '&#10033; = claimed settled, Oct&#8211;Nov 2026 (see notes below) &#8212; unverified</text>')
 
 for name, color, sub, lines, ry, rh in rows:
     svg.append(f'<rect x="0" y="{ry}" width="{LABEL_W}" height="{rh}" fill="{color}"/>')
