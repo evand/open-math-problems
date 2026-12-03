@@ -39,6 +39,14 @@ Nov 18: `vc_sample_compression/` (near-quadratic sample compression for all VC c
 a known open problem in learning theory). Oct 30: `ce_convex_games/` (hardness of approx
 correlated equilibria, 2-player convex games). All unread.
 
+Dec 3 (`d1d2e90`, pointing to `google-deepmind/superhuman/tree/main/cohen_lenstra`):
+- `cohen_lenstra/` — Carlo Pagano + Cogentic (Gemini 4; with Aletheia 2): two papers on
+  Cohen–Lenstra heuristics — average size of the 5-torsion subgroup in class groups of
+  imaginary quadratic fields equals 2, and bounded second moment of 3-torsion in class
+  groups of quadratic fields (3 divides the class number of a positive proportion of both
+  real and imaginary quadratic fields). Same Lean status: formalized by Cogentic on
+  standard axioms, code "will be added here shortly." Unread beyond README.
+
 ## Verdict for the list
 
 None belongs in a tier yet: Lean asserted but not released ⇒ same bucket as the OpenAI

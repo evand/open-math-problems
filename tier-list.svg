@@ -2,13 +2,13 @@
 <rect width="1280" height="734" fill="#131316"/>
 <text x="12" y="30" fill="#f4f4f5" font-size="22" font-weight="bold">Open Problems in Mathematics — a tier list</text>
 <text x="12" y="54" fill="#a1a1aa" font-size="14">ranked by structural centrality &#215; how much a proof would transform mathematics &#8212; not fame, not difficulty &#183; July 2026 &#183; full annotated list below</text>
-<text x="1268" y="30" fill="#f59e0b" font-size="13" text-anchor="end">&#10033; = claimed settled, Oct&#8211;Nov 2026 (see notes below) &#8212; unverified</text>
+<text x="1268" y="30" font-size="13" text-anchor="end"><tspan fill="#22c55e">&#10003; = verified</tspan><tspan fill="#71717a"> &#183; </tspan><tspan fill="#f59e0b">&#10033; = claimed settled, Oct&#8211;Dec 2026 (see notes below)</tspan></text>
 <rect x="0" y="74" width="150" height="64" fill="#ff7f7e"/>
 <rect x="152" y="74" width="1128" height="64" fill="#1e1e22"/>
 <text x="75.0" y="104.0" fill="#18181b" font-size="30" font-weight="bold" text-anchor="middle" dominant-baseline="middle">S</text>
 <text x="75.0" y="126.0" fill="#18181b" font-size="10.5" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Load-bearing pillars</text>
-<rect x="162" y="84" width="164" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
-<text x="244.0" y="100.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Riemann Hypothesis</text>
+<rect x="162" y="84" width="164" height="30" rx="6" fill="#2b2b31" stroke="#22c55e" stroke-width="2"/>
+<text x="244.0" y="100.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✓ Riemann Hypothesis</text>
 <rect x="334" y="84" width="68" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
 <text x="368.0" y="100.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">P vs NP</text>
 <rect x="410" y="84" width="140" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
@@ -71,16 +71,16 @@
 <text x="264.0" y="338.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Mirror symmetry (SYZ/HMS)</text>
 <rect x="374" y="322" width="95" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
 <text x="421.5" y="338.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Restriction</text>
-<rect x="477" y="322" width="144" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="549.0" y="338.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Invariant subspace</text>
-<rect x="629" y="322" width="144" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
-<text x="701.0" y="338.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Soliton resolution</text>
-<rect x="781" y="322" width="98" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
-<text x="830.0" y="338.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Kaplansky</text>
-<rect x="887" y="322" width="194" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
-<text x="984.0" y="338.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Thompson's F amenable?</text>
-<rect x="1089" y="322" width="95" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
-<text x="1136.5" y="338.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Hadwiger</text>
+<rect x="477" y="322" width="161" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
+<text x="557.5" y="338.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Invariant subspace</text>
+<rect x="646" y="322" width="144" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
+<text x="718.0" y="338.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">Soliton resolution</text>
+<rect x="798" y="322" width="98" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
+<text x="847.0" y="338.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Kaplansky</text>
+<rect x="904" y="322" width="194" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
+<text x="1001.0" y="338.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Thompson's F amenable?</text>
+<rect x="1106" y="322" width="95" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
+<text x="1153.5" y="338.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Hadwiger</text>
 <rect x="162" y="360" width="98" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
 <text x="211.0" y="376.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ Erdős APs</text>
 <rect x="268" y="360" width="101" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
@@ -156,7 +156,7 @@
 <rect x="0" y="606" width="150" height="90" fill="#9a9a9a"/>
 <rect x="152" y="606" width="1128" height="90" fill="#1e1e22"/>
 <text x="75.0" y="649.0" fill="#18181b" font-size="30" font-weight="bold" text-anchor="middle" dominant-baseline="middle">🪦</text>
-<text x="75.0" y="671.0" fill="#18181b" font-size="10.5" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Recently fell</text>
+<text x="75.0" y="671.0" fill="#18181b" font-size="10.5" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Pre-list &amp; off-list</text>
 <rect x="162" y="616" width="256" height="30" rx="6" fill="#2b2b31" stroke="#f59e0b" stroke-width="2"/>
 <text x="290.0" y="632.0" fill="#e4e4e7" font-size="13" text-anchor="middle" dominant-baseline="middle">✱ openai/math ×722 ('26, pending)</text>
 <rect x="426" y="616" width="181" height="30" rx="6" fill="#2b2b31" stroke="#3f3f46" stroke-width="1"/>
